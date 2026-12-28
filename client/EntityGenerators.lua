@@ -1,6 +1,6 @@
 Citizen.CreateThread(function()
     while true do
-        Citizen.Wait(Config.ManagedDensity and 100 or 1000)
+        Citizen.Wait(Config.ManagedDensity and 0 or 1000)
 
         if Config.ManagedDensity then
             local timeModifier = 1.0
@@ -14,7 +14,7 @@ Citizen.CreateThread(function()
                     timeModifier = 0.5
                 end
 
-                if weather == "RAIN" or weather == "THUNDER" then
+                if weather == `RAIN` or weather == `THUNDER` then
                     weatherModifier = 0.75
                 end
             end
