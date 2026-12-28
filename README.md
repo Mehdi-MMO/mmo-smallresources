@@ -1,52 +1,101 @@
+# mmo-smallresources
 
-# MMO-smallresources
-[![Donate](https://cdn.discordapp.com/attachments/715130970294059088/1044848075996405820/coffee.png)](https://www.buymeacoffee.com/mehdimmo)
-[![Discord](https://cdn.discordapp.com/attachments/715130970294059088/1044855172494532628/discord.png)](https://discord.gg/FqQFzndxZ4)
+The small things every FiveM roleplay server needs, in one standalone resource. No framework needed, and almost everything can be changed or turned off in `config.lua`.
 
-Standalone Script
-
-## Features
-
-## The Listed Features Are TogggleAble & Configurable
-* Removal of GTA's default HUDs (weapon wheel, cash etc.)
-* Removal of GTA's default vehicles a peds generators
-* Removal of GTA's default weapons & vehicle drops
-* Removal of GTA's blind corner weapon fire
-* Removal of GTA's controller aim assist
-* Removal of GTA's default ambient sounds
-* Removal of GTA's default health regen
-* Removal of GTA's default stamina buff
-* Removal of GTA's default pistol whipping
-
-* Dynamic ped spawner based on the time of day and weather conditions
-* Pointing animation with finger (by pressing "B")
-* Helicoper real take off & landing and HUD
-* Jump spam makes player drop on the ground
-* Flash headlights when car horn is active
-* F8 message print on player drop (disconnect).
-* Ability to add custom blips
-* Discord Rich Presence
-* Custom license plates
-* Drive by speed limit
-* Vehicle disarming
-* Ability to crouch
-* Hands up
-
-### There's more but im tired.
+[Discord](https://discord.gg/FqQFzndxZ4) | [Buy me a coffee](https://www.buymeacoffee.com/mehdimmo)
 
 ## Installation
 
-- Download the script and put it in your fivem resources directory.
-- Add the following code to your server.cfg/resouces.cfg
+1. Download the resource and put it in your `resources` folder. Keep the folder name `mmo-smallresources`.
+2. Add this to your `server.cfg`:
 
 ```
 ensure mmo-smallresources
 ```
 
-## Configuration
+3. Open `config.lua` and set what you want.
 
-There's a config file.
+## Keys & commands
+
+| Key | Command | What it does |
+| --- | --- | --- |
+| Left Ctrl | `/crouch` | Crouch |
+| X | `/handsup` | Hands up |
+| F9 | `/surrender` | Surrender |
+| B | | Point with your finger |
+| Left Alt | | Show or hide player IDs above heads |
+
+Players can change the first three in the FiveM key bindings settings. Pointing and player IDs are set in the config with `Config.PointKeybind` and `Config.PIDToggleKey`.
+
+## Features
+
+### Players
+
+| Feature | Config |
+| --- | --- |
+| Crouching | `Crouch` |
+| Hands up & surrender | `HandsUp` |
+| Player IDs above heads | `PID` |
+| Chance to fall over when spamming jump | `JumpSpam` |
+| PVP | `PVP` |
+| Unlimited stamina | `StaminaBuff` |
+| No idle camera | `IdleCam` |
+| No health regen (set it to `false`) | `HealthRegen` |
+
+### Combat
+
+| Feature | Config |
+| --- | --- |
+| No blind fire from cover | `BlindFire` |
+| No controller aim assist | `AimAssist` |
+| No pistol whipping (set it to `false`) | `PistolWhip` |
+| No weapon drops from NPCs | `WeaponDrops` |
+| No crosshair except on snipers | `weaponReticle` |
+
+### Vehicles
+
+| Feature | Config |
+| --- | --- |
+| No drive by above a set speed | `DriveBy`, `DriveBySpeed` |
+| Headlights flash with the horn | `HornFlash`, `HornFlashEmerg` |
+| No free guns from police cars | `VehRewards` |
+| Random locked NPC vehicles | `lockVehicles`, `lockChance` |
+| Helicopter HUD | `HeliHUD` |
+| Custom license plates | `CustomPlates` |
+
+### World & HUD
+
+| Feature | Config |
+| --- | --- |
+| Traffic & ped density, lower at night and in the rain | `ManagedDensity`, `DynamicPedSpawner`, `GeneratorsDensity` |
+| Areas with no traffic or peds (needs `ManagedDensity` off) | `TrafficZones`, `TrafficArea` |
+| No ambient sounds | `DisableAmbientSounds` |
+| Hide parts of the GTA HUD | `HideHud`, `HudElements` |
+| Custom map blips | `Blips`, `TheBlips` |
+
+### Server
+
+| Feature | Config |
+| --- | --- |
+| Discord Rich Presence with player count & buttons | `DiscordRPC` |
+| Disconnect reasons in F8 | `DisconnectReason` |
+
+`/disconnecttest` shows an example disconnect message. Anyone can use it, so set `Config.DisconnectTest` to `false` on a live server.
+
+## Discord Rich Presence
+
+1. Make an application in the [Discord Developer Portal](https://discord.com/developers/applications) and copy its ID into `ApplicationId`.
+2. Upload your images under Rich Presence and put their names in `IconLarge` and `IconSmall`.
+3. Set `MaxPlayers` and your two buttons.
+
+## Support
+
+Found a bug or have an idea? Open an issue or join the [Discord](https://discord.gg/FqQFzndxZ4).
 
 ## Credits
 
-* [Andyyy#7666 Helicopter Hud](https://github.com/Andyyy7666/HelicopterHUD)
+* [Andyyy7666](https://github.com/Andyyy7666/HelicopterHUD) for the helicopter HUD
+
+## License
+
+[GPL-3.0](LICENSE)
