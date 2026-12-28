@@ -53,7 +53,7 @@ Config.HornFlashEmerg = false     -- Limit flashing to emergency vehicles
 Config.VehRewards = true          -- Set to true to disable vehicle rewards (guns from police cars). Set to false to enable vehicle rewards
 Config.HeliHUD = {                
     hud = true,                   -- Enable helicopter HUD
-    realisitc = true,             -- Enable realistic takeoff/landing
+    realistic = true,             -- Enable realistic takeoff/landing
     UIPosition = { x = -0.36, y = 0.22 }
 }               
 

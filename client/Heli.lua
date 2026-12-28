@@ -75,16 +75,14 @@ if Config.HeliHUD.realistic then
         local heliSpeed = GetEntitySpeed(vehicle) * 2.24  -- to MPH
 
         if IsPedInAnyHeli(ped) then
-            if heliSpeed > 15.0 then
-                if altitude < 3.0 then SetEntityMaxSpeed(vehicle, 1.0)
-                elseif altitude < 5.0 then SetEntityMaxSpeed(vehicle, 2.0)
-                elseif altitude < 10.0 then SetEntityMaxSpeed(vehicle, 3.0)
-                elseif altitude < 15.0 then SetEntityMaxSpeed(vehicle, 4.0)
-                elseif altitude < 20.0 then SetEntityMaxSpeed(vehicle, 6.0)
-                elseif altitude < 25.0 then SetEntityMaxSpeed(vehicle, 7.0)
-                elseif altitude < 30.0 then SetEntityMaxSpeed(vehicle, 10.0)
-                else SetEntityMaxSpeed(vehicle, 300.0)
-                end
+            if heliSpeed > 15.0 or altitude >= 30.0 then SetEntityMaxSpeed(vehicle, 300.0)
+            elseif altitude < 3.0 then SetEntityMaxSpeed(vehicle, 1.0)
+            elseif altitude < 5.0 then SetEntityMaxSpeed(vehicle, 2.0)
+            elseif altitude < 10.0 then SetEntityMaxSpeed(vehicle, 3.0)
+            elseif altitude < 15.0 then SetEntityMaxSpeed(vehicle, 4.0)
+            elseif altitude < 20.0 then SetEntityMaxSpeed(vehicle, 6.0)
+            elseif altitude < 25.0 then SetEntityMaxSpeed(vehicle, 7.0)
+            else SetEntityMaxSpeed(vehicle, 10.0)
             end
         end
     end
