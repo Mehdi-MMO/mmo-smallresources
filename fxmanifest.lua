@@ -5,7 +5,7 @@ lua54 'yes'
 title "mmo-smallresources"
 author "mehdimmo" -- Discord
 description "A script containing multiple essential roleplay functionalities"
-version "1.8.2"
+version "1.9.0"
 
 -- For assistance and updates: https://discord.gg/FqQFzndxZ4
 
