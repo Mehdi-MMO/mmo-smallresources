@@ -60,6 +60,7 @@ Players can change the first three in the FiveM key bindings settings. Pointing 
 | Headlights flash with the horn | `HornFlash`, `HornFlashEmerg` |
 | No free guns from police cars | `VehRewards` |
 | Random locked NPC vehicles | `lockVehicles`, `lockChance` |
+| No rotating cars in the air or flipping them back over (set it to `true`) | `AirControl` |
 | Helicopter HUD & slower takeoff and landing | `HeliHUD` |
 | Custom license plates | `CustomPlates` |
 

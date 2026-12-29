@@ -51,6 +51,7 @@ Config.parkedOnly = false         -- Lock only parked vehicles if true
 Config.HornFlash = true           -- Flash headlights when horn is active
 Config.HornFlashEmerg = false     -- Limit flashing to emergency vehicles
 Config.VehRewards = true          -- Set to true to disable vehicle rewards (guns from police cars). Set to false to enable vehicle rewards
+Config.AirControl = false         -- Set to true to stop drivers from rotating cars in the air or flipping them back over
 Config.HeliHUD = {                
     hud = true,                   -- Enable helicopter HUD
     realistic = true,             -- Enable realistic takeoff/landing
