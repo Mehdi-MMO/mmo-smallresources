@@ -48,5 +48,5 @@ if Config.DisconnectTest then
                 pos = pCoords
             })
         end
-    end, false)
+    end, true)
 end

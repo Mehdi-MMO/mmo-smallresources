@@ -80,7 +80,7 @@ Players can change the first three in the FiveM key bindings settings. Pointing 
 | Discord Rich Presence with player count & buttons | `DiscordRPC` |
 | Disconnect reasons in F8 | `DisconnectReason` |
 
-`/disconnecttest` shows an example disconnect message. Anyone can use it, so set `Config.DisconnectTest` to `false` on a live server.
+`/disconnecttest` shows an example disconnect message. Only admins or players with the `command.disconnecttest` permission can use it.
 
 ## Discord Rich Presence
 
